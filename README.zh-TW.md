@@ -25,7 +25,7 @@ jiovan:
     minio:
         host: '127.0.0.1'
         port: 9000
-        secure-http: true
+        ssl-enabled: true
         access-key: 'foo'
         secret-key: 'bar'
         bucket: 'app'
