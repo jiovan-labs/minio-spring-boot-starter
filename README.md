@@ -28,7 +28,7 @@ jiovan:
         secure-http: true
         access-key: 'foo'
         secret-key: 'bar'
-        bucket-name: 'app'
+        bucket: 'app'
 ```
 
 - Configure your beans with a `MinioClient` bean by constructor or `@Autowired`/`@Resource` annotation, then you can access it as you wish.
@@ -36,8 +36,8 @@ jiovan:
 ## Document
 
 - Github: https://github.com/jiovan-labs/minio-spring-boot-starter
-- Minio homepage: https://min.io
-- Minio github: https://github.com/minio/minio
+- MinIO homepage: https://min.io
+- MinIO GitHub: https://github.com/minio/minio
 
 ## Requirement
 

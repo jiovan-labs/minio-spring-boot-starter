@@ -28,7 +28,7 @@ jiovan:
         secure-http: true
         access-key: 'foo'
         secret-key: 'bar'
-        bucket-name: 'app'
+        bucket: 'app'
 ```
 
 - 通过构造函数或 `@Autowired`/`@Resource` 注解注入一个 `MinioClient` Bean，之后即可随意使用。
@@ -36,8 +36,8 @@ jiovan:
 ## 文档
 
 - GitHub：https://github.com/jiovan-labs/minio-spring-boot-starter
-- Minio 主页：https://min.io
-- Minio GitHub：https://github.com/minio/minio
+- MinIO 主页：https://min.io
+- MinIO GitHub：https://github.com/minio/minio
 
 ## 环境要求
 
